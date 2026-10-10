@@ -1,16 +1,122 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="William Liu / HAO-Z — 穷山距海 天命如归" src="./header-dark.svg" width="100%">
+</picture>
 
-<!--
-**xiaoaojianghu6/xiaoaojianghu6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <samp>
+    <a href="https://about.haozi.dev">about</a> ·
+    <a href="https://haozi.dev">index</a> ·
+    <a href="https://game.8beds.haozi.dev">8 beds</a> ·
+    <a href="mailto:hh15180393122@gmail.com">mail</a>
+  </samp>
+</p>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><samp>I. PROLOGUE</samp></p>
+
+<p align="center">
+I build AI that ships — not demos.<br>
+RAG, agents, MCP — turned into things people actually open on Monday morning.
+</p>
+
+<p align="center">
+<i>BME undergrad at HUST, class of 2027. AI application engineer, indie builder.</i>
+</p>
+
+<br>
+
+<p align="center"><img src="./divider.svg" width="60%" alt=""></p>
+
+<p align="center"><samp>II. THE WORK</samp></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Enterprise Multimodal RAG + MCP**<br>
+<sub><samp>INTERNSHIP · SOLO DELIVERY · LIVE ON INTRANET</samp></sub>
+
+MinerU parsing, a three-layer index — document / navigation / retrieval on SQLite + FAISS — Qwen3-VL-Embedding recall, reranker, Qwen3-4B generation.
+On a 55-question in-house eval: **8.16 vs 5.91** against plain LLM, **9.39s vs 14.49s** latency.
+
+<sub>Internal code. Numbers only.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[Syna](https://github.com/xiaoaojianghu6/SYNA)**<br>
+<sub><samp>ADVENTUREX 2026 · HACKATHON</samp></sub>
+
+AI smart-glasses life log + resonance social.
+Rokid SDK, Android, multimodal LLM, evidence-based recall — memory you can cite, not just scroll.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[8 BEDS 八张床](https://github.com/xiaoaojianghu6/8beds)**<br>
+<sub><samp>INDIE GAME · OPEN SOURCE · <a href="https://game.8beds.haozi.dev">PLAY</a></samp></sub>
+
+A deterministic strategy puzzle. Pure-function rule engine, an A* solver that balances every level.
+Design by search, not by guess.
+
+</td>
+<td width="50%" valign="top">
+
+**[ReSurgSAM2 Experiments](https://github.com/xiaoaojianghu6/experiments-on-resurgsam2)**<br>
+<sub><samp>RESEARCH ENGINEERING · REPRODUCTION</samp></sub>
+
+Reproduced MICCAI 2025 ReSurgSAM2 (CSTMamba + CIFS + DLM), then pushed past it.
+CPU offloading cut peak VRAM **15GB → 6–7GB** at **61.2 FPS** real-time.
+Traced early misdetection and CLIP semantic confusion, then fixed them: partial CLIP unfreezing, weighted object-score loss, an existence token. DDP grid search and ablations lifted the hardest sequences from **28.12% → 51.24%** J&F.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>
+Also — a Dify Text-to-SQL agent (natural language → SQL → chart, via MCP).<br>
+CardioAgent, a multimodal agent paper at ISAIMS 2025 / ACM ICPS.
+</sub></p>
+
+<br>
+
+<p align="center"><img src="./divider.svg" width="60%" alt=""></p>
+
+<p align="center"><samp>III. THE STACK</samp></p>
+
+<p align="center"><sub><samp>
+Python · PyTorch · FastAPI · CUDA · PEFT / LoRA · DDP<br>
+RAG · Agent · MCP · Dify · FAISS · SQLite<br>
+Vite / React · Tauri · Docker · Linux · Cloudflare
+</samp></sub></p>
+
+<p align="center"><sub>
+An old laptop, reborn as an always-on Ubuntu server — Tailscale, Docker, automation.<br>
+A site index synced by Cloudflare Workers. A small crew of AI agents running my own workflow.
+</sub></p>
+
+<br>
+
+<p align="center"><img src="./divider.svg" width="60%" alt=""></p>
+
+<p align="center"><samp>IV. CREDITS</samp></p>
+
+<p align="center"><sub>
+MCM / ICM 2026 — Honorable Mention<br>
+CUMCM 2025 — Provincial First Prize
+</sub></p>
+
+<br>
+
+<p align="center"><samp>V. OFF-SCREEN</samp></p>
+
+<p align="center"><sub>
+Poetry. Solo walks. Cinema and photography. Bach to Radiohead. Table tennis.
+</sub></p>
+
+<br>

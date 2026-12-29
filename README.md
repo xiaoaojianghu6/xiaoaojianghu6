@@ -5,12 +5,13 @@
 </picture>
 
 <p align="center">
-  <samp>
-    <a href="https://about.haozi.dev">about</a> ·
-    <a href="https://haozi.dev">index</a> ·
-    <a href="https://game.8beds.haozi.dev">8 beds</a> ·
-    <a href="mailto:hh15180393122@gmail.com">mail</a>
-  </samp>
+  <a href="https://about.haozi.dev"><kbd>&nbsp;about.haozi.dev ↗&nbsp;</kbd></a>
+  ·
+  <a href="https://haozi.dev"><kbd>&nbsp;haozi.dev ↗&nbsp;</kbd></a>
+  ·
+  <a href="https://game.8beds.haozi.dev"><kbd>&nbsp;Play 8 BEDS ↗&nbsp;</kbd></a>
+  ·
+  <a href="mailto:hh15180393122@gmail.com"><kbd>&nbsp;mail ↗&nbsp;</kbd></a>
 </p>
 
 <br>
@@ -36,7 +37,7 @@ RAG, agents, MCP — turned into things people actually open on Monday morning.
 <tr>
 <td width="50%" valign="top">
 
-**[HUSTory](https://github.com/xiaoaojianghu6/HUSTory)**<br>
+**[HUSTory ↗](https://github.com/xiaoaojianghu6/HUSTory)**<br>
 <sub><samp>BINGYAN HACKATHON 2026 · THIRD PRIZE · TEAM PROJECT</samp></sub>
 
 Gamified campus exploration for HUST students.
@@ -44,35 +45,43 @@ Procedural 2.5D pixel map from OpenStreetMap — **733 real buildings**, **3,045
 Walk to a spot, stamp it, write a story — the top-voted story holds the landmark. Daily quests, weather-gated stamps, and squads. Bingyan Open Platform and Open-Meteo.
 TypeScript, Next.js 15, React 19, MapLibre GL, SQLite (`node:sqlite`), Tailwind CSS 4.
 
+<a href="https://github.com/xiaoaojianghu6/HUSTory"><kbd>&nbsp;Repo ↗&nbsp;</kbd></a>
+
 </td>
 <td width="50%" valign="top">
 
-**[Syna](https://github.com/xiaoaojianghu6/SYNA)**<br>
+**[Syna ↗](https://github.com/xiaoaojianghu6/SYNA)**<br>
 <sub><samp>ADVENTUREX 2026 · HACKATHON</samp></sub>
 
 AI smart-glasses life log + resonance social.
 Rokid SDK, Android, multimodal LLM, evidence-based recall — memory you can cite, not just scroll.
+
+<a href="https://github.com/xiaoaojianghu6/SYNA"><kbd>&nbsp;Repo ↗&nbsp;</kbd></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[8 BEDS 八张床](https://github.com/xiaoaojianghu6/8beds)**<br>
-<sub><samp>INDIE GAME · OPEN SOURCE · <a href="https://game.8beds.haozi.dev">PLAY</a></samp></sub>
+**[8 BEDS 八张床 ↗](https://github.com/xiaoaojianghu6/8beds)**<br>
+<sub><samp>INDIE GAME · OPEN SOURCE</samp></sub>
 
 A deterministic strategy puzzle. Pure-function rule engine, an A* solver that balances every level.
 Design by search, not by guess.
 
+<a href="https://game.8beds.haozi.dev"><kbd>&nbsp;Play Live ↗&nbsp;</kbd></a> &nbsp; <a href="https://github.com/xiaoaojianghu6/8beds"><kbd>&nbsp;Repo ↗&nbsp;</kbd></a>
+
 </td>
 <td width="50%" valign="top">
 
-**[ReSurgSAM2 Experiments](https://github.com/xiaoaojianghu6/experiments-on-resurgsam2)**<br>
+**[ReSurgSAM2 Experiments ↗](https://github.com/xiaoaojianghu6/experiments-on-resurgsam2)**<br>
 <sub><samp>RESEARCH ENGINEERING · REPRODUCTION</samp></sub>
 
 Reproduced MICCAI 2025 ReSurgSAM2 (CSTMamba + CIFS + DLM), then pushed past it.
 CPU offloading cut peak VRAM **15GB → 6–7GB** at **61.2 FPS** real-time.
 Traced early misdetection and CLIP semantic confusion, then fixed them: partial CLIP unfreezing, weighted object-score loss, an existence token. DDP grid search and ablations lifted the hardest sequences from **28.12% → 51.24%** J&F.
+
+<a href="https://github.com/xiaoaojianghu6/experiments-on-resurgsam2"><kbd>&nbsp;Repo ↗&nbsp;</kbd></a>
 
 </td>
 </tr>

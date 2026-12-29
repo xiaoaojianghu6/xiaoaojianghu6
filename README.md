@@ -36,13 +36,13 @@ RAG, agents, MCP — turned into things people actually open on Monday morning.
 <tr>
 <td width="50%" valign="top">
 
-**Enterprise Multimodal RAG + MCP**<br>
-<sub><samp>INTERNSHIP · SOLO DELIVERY · LIVE ON INTRANET</samp></sub>
+**[HUSTory](https://github.com/xiaoaojianghu6/HUSTory)**<br>
+<sub><samp>BINGYAN HACKATHON 2026 · THIRD PRIZE · TEAM PROJECT</samp></sub>
 
-MinerU parsing, a three-layer index — document / navigation / retrieval on SQLite + FAISS — Qwen3-VL-Embedding recall, reranker, Qwen3-4B generation.
-On a 55-question in-house eval: **8.16 vs 5.91** against plain LLM, **9.39s vs 14.49s** latency.
-
-<sub>Internal code. Numbers only.</sub>
+Gamified campus exploration for HUST students.
+Procedural 2.5D pixel map from OpenStreetMap — **733 real buildings**, **3,045 road segments**.
+Walk to a spot, stamp it, write a story — the top-voted story holds the landmark. Daily quests, weather-gated stamps, and squads. Bingyan Open Platform and Open-Meteo.
+TypeScript, Next.js 15, React 19, MapLibre GL, SQLite (`node:sqlite`), Tailwind CSS 4.
 
 </td>
 <td width="50%" valign="top">
@@ -107,6 +107,7 @@ A site index synced by Cloudflare Workers. A small crew of AI agents running my 
 <p align="center"><samp>IV. CREDITS</samp></p>
 
 <p align="center"><sub>
+Bingyan Hackathon 2026 — Third Prize (1st: 1 team · 2nd: 2 teams · 3rd: 3 teams)<br>
 MCM / ICM 2026 — Honorable Mention<br>
 CUMCM 2025 — Provincial First Prize
 </sub></p>
